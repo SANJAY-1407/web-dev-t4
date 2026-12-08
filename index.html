@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MarketAuto — Marketing Automation System</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ==================== AUTHENTICATION VIEW ==================== -->
+  <div id="auth-view" class="auth-wrapper">
+    <div class="auth-container">
+      <div class="auth-brand-panel">
+        <div class="brand-logo-lg">
+          <span class="megaphone-badge"><i class="fa-solid fa-bullhorn"></i></span>
+          <div>
+            <h1>MarketAuto</h1>
+            <p class="tagline">Automate Your Marketing. Accelerate Your Growth.</p>
+          </div>
+        </div>
+        <div class="auth-hero-copy">
+          <h2>Built for SouthStar Digital Marketing Solutions</h2>
+          <p>Coimbatore's premier SaaS marketing automation hub for multi-channel campaigns, subscriber segmentation, visual workflows, and real-time ROI analytics.</p>
+          <ul class="auth-highlights">
+            <li><i class="fa-solid fa-circle-check"></i> Campaign &amp; A/B Testing Studio</li>
+            <li><i class="fa-solid fa-circle-check"></i> Visual Automation Workflow Builder</li>
+            <li><i class="fa-solid fa-circle-check"></i> Tamil Nadu &amp; South India CRM Segments</li>
+            <li><i class="fa-solid fa-circle-check"></i> Instant ₹ ROI &amp; CSV/PDF Reporting</li>
+          </ul>
+        </div>
+        <div class="auth-footer-meta">
+          <span>Project ID: WD-CRM-005</span>
+          <span>Data Alcott Systems</span>
+        </div>
+      </div>
+
+      <div class="auth-form-panel">
+        <div class="demo-security-banner" role="note">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span><strong>Demo Mode Only:</strong> Frontend authentication uses browser LocalStorage for demonstration and is not production-secure.</span>
+        </div>
+
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-auth-tab="login">Sign In</button>
+          <button type="button" class="auth-tab" data-auth-tab="register">Create Account</button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="login-form" class="auth-form active" novalidate>
+          <div class="form-group">
+            <label for="login-email">Email Address</label>
+            <div class="input-icon">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" id="login-email" placeholder="admin@marketauto.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password</label>
+            <div class="input-icon">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="login-password" placeholder="Enter password" required />
+              <button type="button" class="toggle-password" data-target="login-password" aria-label="Toggle password visibility">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+          <div class="auth-options">
+            <label class="checkbox-label">
+              <input type="checkbox" id="remember-me" checked />
+              <span>Remember Me</span>
+            </label>
+            <button type="button" id="forgot-password-btn" class="text-link">Forgot Password?</button>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <i class="fa-solid fa-right-to-bracket"></i> Login to MarketAuto
+          </button>
+
+          <div class="demo-credentials-box">
+            <p class="demo-title">Quick Demo Credentials (Click to Fill)</p>
+            <div class="demo-btns">
+              <button type="button" class="demo-chip" data-email="admin@marketauto.com" data-pass="admin123">
+                <strong>Admin</strong><span>admin@marketauto.com</span>
+              </button>
+              <button type="button" class="demo-chip" data-email="priya@marketauto.com" data-pass="priya123">
+                <strong>Manager</strong><span>priya@marketauto.com</span>
+              </button>
+              <button type="button" class="demo-chip" data-email="aravind@marketauto.com" data-pass="aravind123">
+                <strong>Executive</strong><span>aravind@marketauto.com</span>
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Register Form -->
+        <form id="register-form" class="auth-form" novalidate>
+          <div class="form-group">
+            <label for="reg-name">Full Name</label>
+            <div class="input-icon">
+              <i class="fa-regular fa-user"></i>
+              <input type="text" id="reg-name" placeholder="e.g., Kavitha Murugan" required />
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="reg-email">Email Address</label>
+              <div class="input-icon">
+                <i class="fa-regular fa-envelope"></i>
+                <input type="email" id="reg-email" placeholder="name@southstardigital.in" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="reg-phone">Mobile Number</label>
+              <div class="input-icon">
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" id="reg-phone" placeholder="+91 98765 43210" required />
+              </div>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="reg-password">Password</label>
+              <div class="input-icon">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="reg-password" placeholder="Min 6 characters" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="reg-confirm">Confirm Password</label>
+              <div class="input-icon">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="reg-confirm" placeholder="Repeat password" required />
+              </div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <i class="fa-solid fa-user-plus"></i> Create Demo Account
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN APPLICATION SHELL ==================== -->
+  <div id="app-shell" class="app-shell hidden">
+    <div id="sidebar-overlay" class="sidebar-overlay"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-header">
+        <div class="brand-mini">
+          <span class="megaphone-badge sm"><i class="fa-solid fa-bullhorn"></i></span>
+          <div>
+            <span class="brand-name">MarketAuto</span>
+            <span class="brand-sub">SouthStar Digital</span>
+          </div>
+        </div>
+        <button type="button" id="sidebar-close" class="icon-btn mobile-only" aria-label="Close sidebar">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebar-nav">
+        <a href="#dashboard" class="nav-item active" data-module="dashboard">
+          <i class="fa-solid fa-chart-pie"></i><span>Dashboard</span>
+        </a>
+        <a href="#campaigns" class="nav-item" data-module="campaigns">
+          <i class="fa-solid fa-paper-plane"></i><span>Campaigns</span>
+        </a>
+        <a href="#templates" class="nav-item" data-module="templates">
+          <i class="fa-solid fa-envelope-open-text"></i><span>Email Templates</span>
+        </a>
+        <a href="#subscribers" class="nav-item" data-module="subscribers">
+          <i class="fa-solid fa-users"></i><span>Subscribers</span>
+        </a>
+        <a href="#analytics" class="nav-item" data-module="analytics">
+          <i class="fa-solid fa-chart-line"></i><span>Analytics</span>
+        </a>
+        <a href="#workflows" class="nav-item" data-module="workflows">
+          <i class="fa-solid fa-diagram-project"></i><span>Automation Workflows</span>
+        </a>
+        <a href="#landing-pages" class="nav-item" data-module="landing-pages">
+          <i class="fa-solid fa-window-maximize"></i><span>Landing Pages</span>
+        </a>
+        <a href="#reports" class="nav-item" data-module="reports">
+          <i class="fa-solid fa-file-invoice-dollar"></i><span>Reports</span>
+        </a>
+        <a href="#users" class="nav-item" data-module="users" data-role-req="Administrator,Marketing Manager">
+          <i class="fa-solid fa-user-shield"></i><span>User Management</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="user-card-mini">
+          <div class="avatar-circle" id="sidebar-avatar">KR</div>
+          <div class="user-meta">
+            <strong id="sidebar-user-name">Karthik Raj</strong>
+            <span id="sidebar-user-role">Administrator</span>
+          </div>
+        </div>
+        <button type="button" id="logout-btn" class="btn btn-outline btn-sm btn-block">
+          <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrapper">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" id="sidebar-toggle" class="icon-btn" aria-label="Open navigation">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <div>
+            <h2 id="page-title">Dashboard</h2>
+            <p class="page-subtitle" id="page-subtitle">SouthStar Digital Marketing Solutions • Coimbatore, TN</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <div class="global-search-wrap">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="global-search" placeholder="Search campaigns, subscribers, templates..." autocomplete="off" />
+            <div id="global-search-results" class="search-dropdown hidden"></div>
+          </div>
+
+          <button type="button" id="dark-mode-toggle" class="icon-btn" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+
+          <div class="notif-wrap">
+            <button type="button" id="notif-bell" class="icon-btn" title="Notifications" aria-label="Notifications">
+              <i class="fa-regular fa-bell"></i>
+              <span id="notif-badge" class="badge-count">0</span>
+            </button>
+            <div id="notif-panel" class="notif-dropdown hidden">
+              <div class="notif-header">
+                <strong>Notifications</strong>
+                <div class="notif-actions">
+                  <button type="button" id="mark-all-read-btn" class="text-link-sm">Mark all read</button>
+                  <button type="button" id="clear-notifs-btn" class="text-link-sm danger">Clear</button>
+                </div>
+              </div>
+              <div id="notif-list" class="notif-list"></div>
+            </div>
+          </div>
+
+          <div class="topbar-profile" id="topbar-profile-btn">
+            <div class="avatar-circle sm" id="topbar-avatar">KR</div>
+            <span class="profile-name hide-sm" id="topbar-user-name">Karthik Raj</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Module Views -->
+      <main id="main-content" class="main-content">
+        <!-- 1. DASHBOARD MODULE -->
+        <section id="module-dashboard" class="module-section active">
+          <div class="section-toolbar">
+            <div>
+              <h3>Marketing Overview</h3>
+              <p class="muted">Real-time simulated metrics for SouthStar Digital Marketing Solutions</p>
+            </div>
+            <div class="filter-pills" id="dashboard-date-filters">
+              <button type="button" class="pill-btn" data-range="today">Today</button>
+              <button type="button" class="pill-btn" data-range="week">This Week</button>
+              <button type="button" class="pill-btn active" data-range="month">This Month</button>
+              <button type="button" class="pill-btn" data-range="year">This Year</button>
+            </div>
+          </div>
+
+          <div class="stats-grid" id="dashboard-stats-grid"></div>
+
+          <div class="charts-grid-2">
+            <div class="card chart-card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-chart-column text-red"></i> Campaign Performance</h4>
+                <span class="chip-soft">Sent vs Opened vs Clicked</span>
+              </div>
+              <div class="chart-box"><canvas id="chart-campaign-perf"></canvas></div>
+            </div>
+            <div class="card chart-card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-user-plus text-red"></i> Subscriber Growth</h4>
+                <span class="chip-soft">Monthly Trend</span>
+              </div>
+              <div class="chart-box"><canvas id="chart-subscriber-growth"></canvas></div>
+            </div>
+          </div>
+
+          <div class="charts-grid-2">
+            <div class="card chart-card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-envelope-open text-red"></i> Email Open Rate Distribution</h4>
+                <span class="chip-soft">By Campaign Type</span>
+              </div>
+              <div class="chart-box"><canvas id="chart-open-rate"></canvas></div>
+            </div>
+            <div class="card chart-card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-arrow-pointer text-red"></i> Click-Through Rate Breakdown</h4>
+                <span class="chip-soft">Audience Segments</span>
+              </div>
+              <div class="chart-box"><canvas id="chart-ctr"></canvas></div>
+            </div>
+          </div>
+
+          <div class="dashboard-bottom-grid">
+            <div class="card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-clock-rotate-left text-red"></i> Recent Campaigns</h4>
+                <button type="button" class="text-link-sm" data-goto="campaigns">View All</button>
+              </div>
+              <div class="table-responsive">
+                <table class="data-table compact">
+                  <thead>
+                    <tr>
+                      <th>Campaign</th>
+                      <th>Status</th>
+                      <th>Open Rate</th>
+                      <th>Revenue</th>
+                    </tr>
+                  </thead>
+                  <tbody id="dash-recent-campaigns"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-calendar-days text-red"></i> Upcoming Campaigns</h4>
+              </div>
+              <div id="dash-upcoming-campaigns" class="list-stack"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-bolt text-red"></i> Recent Activities</h4>
+              </div>
+              <div id="dash-recent-activities" class="activity-feed"></div>
+            </div>
+          </div>
+
+          <div class="charts-grid-2">
+            <div class="card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-users-viewfinder text-red"></i> Subscriber Overview</h4>
+              </div>
+              <div id="dash-subscriber-overview" class="overview-grid"></div>
+            </div>
+            <div class="card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-indian-rupee-sign text-red"></i> Marketing ROI Summary</h4>
+              </div>
+              <div id="dash-roi-summary" class="roi-summary-box"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. CAMPAIGNS MODULE -->
+        <section id="module-campaigns" class="module-section">
+          <div class="section-toolbar">
+            <div class="sub-tabs">
+              <button type="button" class="sub-tab active" data-camp-tab="list">All Campaigns</button>
+              <button type="button" class="sub-tab" data-camp-tab="abtest">A/B Testing Lab</button>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" id="btn-new-campaign" class="btn btn-primary">
+                <i class="fa-solid fa-plus"></i> Create Campaign
+              </button>
+            </div>
+          </div>
+
+          <div id="campaigns-list-pane">
+            <div class="card filter-bar">
+              <div class="filter-controls">
+                <div class="input-icon">
+                  <i class="fa-solid fa-search"></i>
+                  <input type="text" id="camp-search" placeholder="Search by ID, name, subject..." />
+                </div>
+                <select id="camp-filter-status">
+                  <option value="all">All Statuses</option>
+                  <option value="Draft">Draft</option>
+                  <option value="Scheduled">Scheduled</option>
+                  <option value="In Progress">In Progress</option>
+                  <option value="Completed">Completed</option>
+                  <option value="Cancelled">Cancelled</option>
+                </select>
+                <select id="camp-filter-type">
+                  <option value="all">All Types</option>
+                  <option value="Promotional">Promotional</option>
+                  <option value="Newsletter">Newsletter</option>
+                  <option value="Product Launch">Product Launch</option>
+                  <option value="Festival Offer">Festival Offer</option>
+                  <option value="Welcome Series">Welcome Series</option>
+                </select>
+                <select id="camp-sort">
+                  <option value="date-desc">Newest First</option>
+                  <option value="date-asc">Oldest First</option>
+                  <option value="name-asc">Name (A-Z)</option>
+                  <option value="status">Status</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Campaign ID</th>
+                      <th>Campaign Name</th>
+                      <th>Type</th>
+                      <th>Subject Line</th>
+                      <th>Target Audience</th>
+                      <th>Scheduled Date</th>
+                      <th>Status</th>
+                      <th>Created By</th>
+                      <th>Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="campaigns-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div id="campaigns-abtest-pane" class="hidden">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h4><i class="fa-solid fa-flask text-red"></i> A/B Testing Simulator</h4>
+                  <p class="muted">Compare two subject line &amp; CTA variants with simulated South Indian audience splits</p>
+                </div>
+                <button type="button" id="btn-new-abtest" class="btn btn-primary btn-sm">
+                  <i class="fa-solid fa-plus"></i> New A/B Test
+                </button>
+              </div>
+              <div id="abtest-list" class="abtest-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. EMAIL TEMPLATES MODULE -->
+        <section id="module-templates" class="module-section">
+          <div class="section-toolbar">
+            <div class="filter-controls">
+              <div class="input-icon">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="tpl-search" placeholder="Search templates..." />
+              </div>
+              <select id="tpl-filter-cat">
+                <option value="all">All Categories</option>
+                <option value="Welcome Email">Welcome Email</option>
+                <option value="Promotional Email">Promotional Email</option>
+                <option value="Newsletter">Newsletter</option>
+                <option value="Product Launch">Product Launch</option>
+                <option value="Festival Offers">Festival Offers</option>
+                <option value="Customer Appreciation">Customer Appreciation</option>
+                <option value="Abandoned Cart">Abandoned Cart</option>
+                <option value="Special Discounts">Special Discounts</option>
+              </select>
+            </div>
+            <button type="button" id="btn-new-template" class="btn btn-primary">
+              <i class="fa-solid fa-plus"></i> Create Template
+            </button>
+          </div>
+
+          <div id="templates-grid" class="templates-grid"></div>
+        </section>
+
+        <!-- 4. SUBSCRIBERS MODULE -->
+        <section id="module-subscribers" class="module-section">
+          <div class="section-toolbar">
+            <div class="toolbar-actions wrap">
+              <button type="button" id="btn-new-subscriber" class="btn btn-primary">
+                <i class="fa-solid fa-user-plus"></i> Add Subscriber
+              </button>
+              <label class="btn btn-outline file-btn">
+                <i class="fa-solid fa-file-import"></i> Import CSV
+                <input type="file" id="csv-import-input" accept=".csv" hidden />
+              </label>
+              <button type="button" id="btn-export-csv" class="btn btn-outline">
+                <i class="fa-solid fa-file-export"></i> Export CSV
+              </button>
+              <button type="button" id="btn-bulk-delete" class="btn btn-danger hidden">
+                <i class="fa-solid fa-trash"></i> Delete Selected (<span id="bulk-count">0</span>)
+              </button>
+            </div>
+          </div>
+
+          <div class="card filter-bar">
+            <div class="filter-controls">
+              <div class="input-icon">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="sub-search" placeholder="Search name, email, city..." />
+              </div>
+              <select id="sub-filter-segment">
+                <option value="all">All Segments</option>
+                <option value="New Customers">New Customers</option>
+                <option value="Regular Customers">Regular Customers</option>
+                <option value="Premium Customers">Premium Customers</option>
+                <option value="Inactive Customers">Inactive Customers</option>
+                <option value="Festival Shoppers">Festival Shoppers</option>
+                <option value="Interested Customers">Interested Customers</option>
+              </select>
+              <select id="sub-filter-status">
+                <option value="all">All Statuses</option>
+                <option value="Subscribed">Subscribed</option>
+                <option value="Unsubscribed">Unsubscribed</option>
+                <option value="Pending">Pending</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th><input type="checkbox" id="sub-select-all" aria-label="Select all subscribers" /></th>
+                    <th>Subscriber ID</th>
+                    <th>Full Name</th>
+                    <th>Email Address</th>
+                    <th>Phone Number</th>
+                    <th>Location</th>
+                    <th>Joined Date</th>
+                    <th>Segment</th>
+                    <th>Status</th>
+                    <th>Consent</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="subscribers-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- 5. ANALYTICS MODULE -->
+        <section id="module-analytics" class="module-section">
+          <div class="section-toolbar">
+            <div class="demo-pill"><i class="fa-solid fa-circle-info"></i> Simulated Demo Analytics Data</div>
+            <div class="filter-controls">
+              <label for="analytics-campaign-select" class="sr-only">Select Campaign</label>
+              <select id="analytics-campaign-select"></select>
+            </div>
+          </div>
+
+          <div class="stats-grid" id="analytics-kpis"></div>
+
+          <div class="charts-grid-2">
+            <div class="card chart-card">
+              <div class="card-header"><h4>Campaign Performance Funnel</h4></div>
+              <div class="chart-box"><canvas id="chart-analytics-funnel"></canvas></div>
+            </div>
+            <div class="card chart-card">
+              <div class="card-header"><h4>Open Rate Comparison (%)</h4></div>
+              <div class="chart-box"><canvas id="chart-analytics-open-cmp"></canvas></div>
+            </div>
+          </div>
+
+          <div class="charts-grid-2">
+            <div class="card chart-card">
+              <div class="card-header"><h4>Click Rate Comparison (%)</h4></div>
+              <div class="chart-box"><canvas id="chart-analytics-click-cmp"></canvas></div>
+            </div>
+            <div class="card chart-card">
+              <div class="card-header"><h4>Monthly Subscriber Growth &amp; Conversions</h4></div>
+              <div class="chart-box"><canvas id="chart-analytics-growth"></canvas></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. AUTOMATION WORKFLOWS MODULE -->
+        <section id="module-workflows" class="module-section">
+          <div class="section-toolbar">
+            <div>
+              <h3>Visual Automation Workflows</h3>
+              <p class="muted">Build, toggle, and simulate automated customer journeys</p>
+            </div>
+            <button type="button" id="btn-new-workflow" class="btn btn-primary">
+              <i class="fa-solid fa-plus"></i> Create Workflow
+            </button>
+          </div>
+
+          <div class="workflows-layout">
+            <div class="card workflow-list-card">
+              <div class="card-header"><h4>Workflows</h4></div>
+              <div id="workflows-list" class="workflow-list"></div>
+            </div>
+            <div class="card workflow-canvas-card">
+              <div class="card-header" id="workflow-canvas-header">
+                <h4>Select a workflow</h4>
+              </div>
+              <div id="workflow-canvas" class="workflow-canvas"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. LANDING PAGES MODULE -->
+        <section id="module-landing-pages" class="module-section">
+          <div class="section-toolbar">
+            <div>
+              <h3>Landing Page Builder</h3>
+              <p class="muted">Design high-converting Tamil Nadu campaign landing pages</p>
+            </div>
+            <button type="button" id="btn-new-lp" class="btn btn-primary">
+              <i class="fa-solid fa-plus"></i> Create Landing Page
+            </button>
+          </div>
+
+          <div id="landing-pages-grid" class="lp-grid"></div>
+        </section>
+
+        <!-- 8. REPORTS MODULE -->
+        <section id="module-reports" class="module-section">
+          <div class="section-toolbar">
+            <div>
+              <h3>Marketing Reports &amp; ROI Calculator</h3>
+              <p class="muted">Generate downloadable CSV and printable PDF reports in ₹</p>
+            </div>
+            <div class="toolbar-actions">
+              <button type="button" id="btn-export-report-csv" class="btn btn-outline">
+                <i class="fa-solid fa-file-csv"></i> Export CSV
+              </button>
+              <button type="button" id="btn-print-report" class="btn btn-primary">
+                <i class="fa-solid fa-print"></i> Print / Save PDF
+              </button>
+            </div>
+          </div>
+
+          <div class="card filter-bar">
+            <div class="filter-controls">
+              <select id="report-type">
+                <option value="Campaign Performance Report">Campaign Performance Report</option>
+                <option value="Subscriber Growth Report">Subscriber Growth Report</option>
+                <option value="Email Engagement Report">Email Engagement Report</option>
+                <option value="Conversion Report">Conversion Report</option>
+                <option value="Marketing ROI Report">Marketing ROI Report</option>
+                <option value="Automation Performance Report">Automation Performance Report</option>
+              </select>
+              <select id="report-date-range">
+                <option value="Last 7 Days">Last 7 Days</option>
+                <option value="Last 30 Days" selected>Last 30 Days</option>
+                <option value="This Quarter">This Quarter</option>
+                <option value="This Year">This Year</option>
+              </select>
+              <select id="report-campaign-filter">
+                <option value="all">All Campaigns</option>
+              </select>
+              <button type="button" id="btn-generate-report" class="btn btn-primary">
+                <i class="fa-solid fa-bolt"></i> Generate Report
+              </button>
+            </div>
+          </div>
+
+          <div class="reports-grid">
+            <div class="card" id="report-output-card">
+              <div class="card-header">
+                <h4 id="report-output-title">Campaign Performance Report</h4>
+                <span class="chip-soft" id="report-generated-at">Ready</span>
+              </div>
+              <div id="report-summary-cards" class="overview-grid"></div>
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead id="report-thead"></thead>
+                  <tbody id="report-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h4><i class="fa-solid fa-calculator text-red"></i> Marketing ROI Calculator (₹)</h4>
+              </div>
+              <form id="roi-calculator-form" class="roi-calc-form">
+                <div class="form-group">
+                  <label for="roi-revenue">Campaign Revenue (₹)</label>
+                  <input type="number" id="roi-revenue" value="850000" min="0" required />
+                </div>
+                <div class="form-group">
+                  <label for="roi-cost">Marketing Cost (₹)</label>
+                  <input type="number" id="roi-cost" value="175000" min="1" required />
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Calculate ROI</button>
+              </form>
+              <div id="roi-calc-result" class="roi-result-box"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 9. USER MANAGEMENT MODULE -->
+        <section id="module-users" class="module-section">
+          <div class="section-toolbar">
+            <div>
+              <h3>Team &amp; Role Management</h3>
+              <p class="muted">SouthStar Digital Marketing Solutions — Coimbatore Head Office</p>
+            </div>
+            <button type="button" id="btn-new-user" class="btn btn-primary">
+              <i class="fa-solid fa-user-plus"></i> Add Team Member
+            </button>
+          </div>
+
+          <div class="card">
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>User</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Title</th>
+                    <th>Location</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="users-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- ==================== MODALS & TOASTS ==================== -->
+  <div id="app-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title">Modal Title</h3>
+        <button type="button" class="icon-btn modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="preview-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-header">
+        <h3 id="preview-modal-title">Preview</h3>
+        <button type="button" class="icon-btn preview-close" aria-label="Close preview"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="preview-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog modal-sm">
+      <div class="modal-header">
+        <h3 id="confirm-title">Confirm Action</h3>
+        <button type="button" class="icon-btn confirm-close" aria-label="Close confirmation"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-message">Are you sure?</p>
+        <div class="modal-footer-btns">
+          <button type="button" class="btn btn-outline confirm-close">Cancel</button>
+          <button type="button" id="confirm-ok-btn" class="btn btn-danger">Confirm</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

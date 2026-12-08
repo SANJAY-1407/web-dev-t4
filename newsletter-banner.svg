@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="800" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B91C1C"/>
+      <stop offset="1" stop-color="#1F2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="320" rx="20" fill="url(#g4)"/>
+  <text x="60" y="130" fill="#FEE2E2" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="3">WEEKLY INSIGHTS</text>
+  <text x="60" y="180" fill="#FFFFFF" font-family="sans-serif" font-size="40" font-weight="800">SouthStar Newsletter</text>
+  <text x="60" y="220" fill="#FEE2E2" font-family="sans-serif" font-size="20">Growth Strategies for Tamil Nadu Businesses</text>
+</svg>

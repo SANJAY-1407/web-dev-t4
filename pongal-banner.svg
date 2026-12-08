@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="800" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DC2626"/>
+      <stop offset="1" stop-color="#991B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="320" rx="20" fill="url(#g1)"/>
+  <circle cx="680" cy="70" r="90" fill="#FEE2E2" fill-opacity="0.14"/>
+  <circle cx="120" cy="270" r="110" fill="#FFFFFF" fill-opacity="0.08"/>
+  <path d="M60 240Q200 180 340 240T620 240T800 220V320H0V250Z" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="60" y="130" fill="#FEE2E2" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="3">SOUTHSTAR DIGITAL • TAMIL NADU</text>
+  <text x="60" y="180" fill="#FFFFFF" font-family="sans-serif" font-size="42" font-weight="800">Pongal Special Offers 2026</text>
+  <text x="60" y="220" fill="#FEE2E2" font-family="sans-serif" font-size="20">Celebrate Harvest Season with Exclusive Marketing Deals</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" fill="none">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="800" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F2937"/>
+      <stop offset="1" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="320" rx="20" fill="url(#g3)"/>
+  <rect x="560" y="50" width="180" height="220" rx="16" fill="#FFFFFF" fill-opacity="0.1"/>
+  <text x="60" y="130" fill="#FCA5A5" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="3">PRODUCT LAUNCH</text>
+  <text x="60" y="180" fill="#FFFFFF" font-family="sans-serif" font-size="42" font-weight="800">MarketAuto AI Suite</text>
+  <text x="60" y="220" fill="#E5E7EB" font-family="sans-serif" font-size="20">Smart Segmentation &amp; Automated Drip Workflows</text>
+</svg>

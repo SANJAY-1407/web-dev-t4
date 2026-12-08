@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="festBg" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="60%" stop-color="#B91C1C"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#festBg)"/>
+  <!-- Festive Lamps -->
+  <circle cx="585" cy="195" r="35" fill="#FDE68A" fill-opacity="0.25"/>
+  <path d="M585 160 C596 178 596 192 585 198 C574 192 574 178 585 160 Z" fill="#F59E0B"/>
+  <path d="M545 202 Q585 232 625 202 Z" fill="#D97706"/>
+  <circle cx="685" cy="175" r="45" fill="#FDE68A" fill-opacity="0.25"/>
+  <path d="M685 130 C700 154 700 170 685 178 C670 170 670 154 685 130 Z" fill="#FBBF24"/>
+  <path d="M635 182 Q685 218 735 182 Z" fill="#F59E0B"/>
+  <rect x="64" y="68" width="210" height="32" rx="16" fill="#F59E0B"/>
+  <text x="84" y="89" fill="#1F2937" font-family="system-ui, sans-serif" font-size="14" font-weight="800">FESTIVE BONANZA</text>
+  <text x="64" y="162" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="40" font-weight="800">Diwali &amp; Tamil New Year</text>
+  <text x="64" y="212" fill="#FDE68A" font-family="system-ui, sans-serif" font-size="30" font-weight="700">Special Discounts Up to 50%</text>
+  <text x="64" y="258" fill="#FEE2E2" font-family="system-ui, sans-serif" font-size="18">Celebrate with exclusive vouchers for valued SouthStar customers</text>
+</svg>

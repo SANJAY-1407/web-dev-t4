@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="launchBg" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1F2937"/>
+      <stop offset="55%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#launchBg)"/>
+  <circle cx="640" cy="200" r="145" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+  <circle cx="640" cy="200" r="98" stroke="#FEE2E2" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="8 8"/>
+  <!-- Stylized Dashboard Window -->
+  <rect x="520" y="105" width="225" height="190" rx="16" fill="#FFFFFF" fill-opacity="0.96"/>
+  <rect x="540" y="128" width="90" height="14" rx="7" fill="#DC2626"/>
+  <rect x="540" y="154" width="185" height="10" rx="5" fill="#E5E7EB"/>
+  <rect x="540" y="178" width="52" height="90" rx="8" fill="#FEE2E2"/>
+  <rect x="606" y="198" width="52" height="70" rx="8" fill="#DC2626"/>
+  <rect x="672" y="162" width="52" height="106" rx="8" fill="#16A34A"/>
+  <rect x="64" y="68" width="185" height="32" rx="16" fill="#DC2626"/>
+  <text x="86" y="89" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">NEW PRODUCT LAUNCH</text>
+  <text x="64" y="162" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="40" font-weight="800">MarketAuto AI 2.0</text>
+  <text x="64" y="210" fill="#FEE2E2" font-family="system-ui, sans-serif" font-size="24" font-weight="600">Smarter Campaigns, Faster ROI</text>
+  <text x="64" y="256" fill="#D1D5DB" font-family="system-ui, sans-serif" font-size="17">Built for agile teams by SouthStar &amp; Data Alcott Systems</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" fill="none">
+  <defs>
+    <linearGradient id="welcomeBg" x1="0" y1="0" x2="800" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DC2626"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" rx="20" fill="url(#welcomeBg)"/>
+  <circle cx="645" cy="200" r="115" fill="#FFFFFF" fill-opacity="0.12"/>
+  <circle cx="645" cy="200" r="78" fill="#FFFFFF" fill-opacity="0.18"/>
+  <path d="M615 200 L638 223 L682 175" stroke="#4ADE80" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="64" y="72" width="180" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.2"/>
+  <text x="84" y="93" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="700">WELCOME TO SOUTHSTAR</text>
+  <text x="64" y="166" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="40" font-weight="800">Vanakkam &amp; Welcome!</text>
+  <text x="64" y="214" fill="#FEE2E2" font-family="system-ui, sans-serif" font-size="24" font-weight="600">Thank You for Joining MarketAuto</text>
+  <text x="64" y="258" fill="#FECACA" font-family="system-ui, sans-serif" font-size="17">Automated journeys tailored for your business growth across India</text>
+</svg>
